@@ -1,0 +1,9 @@
+{
+  "users": {},
+  "hr_list": [],
+  "hr_settings": {
+    "123456789": {
+      "match_threshold": 45
+    }
+  }
+}
